@@ -5,6 +5,6 @@ class TodoCreate(BaseModel):
     completed: bool = False
 
 class Todo(BaseModel):
-    id: str
+    uuid: str
     title: str
     completed: bool
